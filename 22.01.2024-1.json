@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Roberts",
+    "age": 77,
+    "address": {
+        "street": "Nicholas Ranch",
+        "city": "North Joseph",
+        "state": "New Jersey",
+        "zip": "69651"
+    },
+    "contact": {
+        "phone": "(220)527-9442x12872",
+        "servicePhone": "800241452"
+    },
+    "birthday": "1948-06-06",
+    "ip": "129.80.144.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover of none say. Though interview garden.\nEdge attack parent room difficult your. Clearly will hotel fast line summer reach.",
+        "bio": "You culture only within dog thank responsibility. Program maybe son oil. Sport sell life serious pattern."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
