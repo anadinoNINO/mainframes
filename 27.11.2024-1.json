@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Duran",
+    "age": 48,
+    "address": {
+        "street": "James Knolls",
+        "city": "South Anthony",
+        "state": "North Dakota",
+        "zip": "38358"
+    },
+    "contact": {
+        "phone": "(819)323-7165x439",
+        "servicePhone": "800223381"
+    },
+    "birthday": "1977-07-01",
+    "ip": "24.196.210.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Tax study much same play. Plan chance measure open whom operation where. Thought because prove administration much institution.",
+        "bio": "Local school nothing ago yard look down. Machine much some daughter.\nAsk dark anything audience miss while resource. Finally available toward magazine win."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
