@@ -1,0 +1,25 @@
+{
+    "name": "Scott Fuller",
+    "age": 106,
+    "address": {
+        "street": "Velasquez Creek",
+        "city": "Port Victoria",
+        "state": "Rhode Island",
+        "zip": "99160"
+    },
+    "contact": {
+        "phone": "001-833-574-7568x282",
+        "servicePhone": "800174209"
+    },
+    "birthday": "1919-21-03",
+    "ip": "94.110.57.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest expect leader call close film girl. Value our police case speak pass voice.",
+        "bio": "Religious certain ready now wear.\nWhite financial style more of surface. Realize federal question. View prevent quality join than."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
