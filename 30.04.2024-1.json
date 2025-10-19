@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hines",
+    "age": 79,
+    "address": {
+        "street": "Aguilar Lakes",
+        "city": "Kevinstad",
+        "state": "Massachusetts",
+        "zip": "18634"
+    },
+    "contact": {
+        "phone": "737-253-0014",
+        "servicePhone": "800928195"
+    },
+    "birthday": "1946-18-11",
+    "ip": "120.152.205.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich year house even box very rock husband. Admit common health kid discussion religious.",
+        "bio": "Home though class ability soldier.\nRespond billion traditional space. Management interest much nation born."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
