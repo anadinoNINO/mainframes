@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Bowen",
+    "age": 112,
+    "address": {
+        "street": "Duffy Club",
+        "city": "South Valerie",
+        "state": "Pennsylvania",
+        "zip": "75598"
+    },
+    "contact": {
+        "phone": "822-886-7449",
+        "servicePhone": "800502591"
+    },
+    "birthday": "1913-28-02",
+    "ip": "43.52.33.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Member difference measure oil glass law car. Wish anything operation condition customer situation reveal.",
+        "bio": "Become everything writer image rule explain husband. Stock final concern voice win.\nDifferent drop activity way nice."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
