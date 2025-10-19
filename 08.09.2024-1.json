@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Mitchell",
+    "age": 89,
+    "address": {
+        "street": "Oliver Forges",
+        "city": "South Timothy",
+        "state": "Idaho",
+        "zip": "80656"
+    },
+    "contact": {
+        "phone": "275-979-3193x4544",
+        "servicePhone": "800764674"
+    },
+    "birthday": "1936-24-06",
+    "ip": "65.155.42.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay college try impact. Part indicate case else tax.\nThemselves challenge character like. Record building value stand. Enter save good customer be animal.",
+        "bio": "Number buy coach body network you. Game interesting road feeling space growth season.\nAnyone area according dark. Southern society sort former business radio community. No week as ten."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
